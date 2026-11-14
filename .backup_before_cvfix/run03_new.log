@@ -1,0 +1,186 @@
+Loading processed data...
+  Shape: (617799, 35)
+  High-risk rate: 1.60%
+  NaN remaining in features: 0
+
+Temporal split:
+  Train: 494,239 samples (2021-01-01 04:00:00 to 2024-03-20 17:00:00)
+  Test:  123,560 samples (2024-03-20 17:00:00 to 2024-12-31 22:00:00)
+  Train high-risk rate: 1.66%
+  Test high-risk rate:  1.38%
+
+============================================================
+Running TimeSeriesSplit Cross-Validation
+============================================================
+
+--- Fold 1/5 ---
+  Train: 82,374 (high-risk: 1,305, 1.58%)
+  Val:   82,373 (high-risk: 1,240, 1.51%)
+  LR:   P=0.4485  R=0.6500  F1=0.5308  PR-AUC=0.5484
+  RF:   P=0.4964  R=0.6629  F1=0.5677  PR-AUC=0.4879
+  XGB:  P=0.4678  R=0.6742  F1=0.5524  PR-AUC=0.5680
+
+--- Fold 2/5 ---
+  Train: 164,747 (high-risk: 2,545, 1.54%)
+  Val:   82,373 (high-risk: 406, 0.49%)
+  LR:   P=0.6253  R=0.6576  F1=0.6411  PR-AUC=0.7055
+  RF:   P=0.6366  R=0.6773  F1=0.6563  PR-AUC=0.6608
+  XGB:  P=0.3162  R=0.6502  F1=0.4255  PR-AUC=0.4942
+
+--- Fold 3/5 ---
+  Train: 247,120 (high-risk: 2,951, 1.19%)
+  Val:   82,373 (high-risk: 2,593, 3.15%)
+  LR:   P=0.6897  R=0.8153  F1=0.7473  PR-AUC=0.8232
+  RF:   P=0.6835  R=0.7763  F1=0.7270  PR-AUC=0.7820
+  XGB:  P=0.6043  R=0.6649  F1=0.6331  PR-AUC=0.6640
+
+--- Fold 4/5 ---
+  Train: 329,493 (high-risk: 5,544, 1.68%)
+  Val:   82,373 (high-risk: 1,887, 2.29%)
+  LR:   P=0.6568  R=0.6948  F1=0.6753  PR-AUC=0.7602
+  RF:   P=0.6773  R=0.7430  F1=0.7086  PR-AUC=0.7834
+  XGB:  P=0.6021  R=0.7451  F1=0.6660  PR-AUC=0.7197
+
+--- Fold 5/5 ---
+  Train: 411,866 (high-risk: 7,431, 1.80%)
+  Val:   82,373 (high-risk: 765, 0.93%)
+  LR:   P=0.4712  R=0.6523  F1=0.5471  PR-AUC=0.6005
+  RF:   P=0.4705  R=0.6575  F1=0.5485  PR-AUC=0.6232
+  XGB:  P=0.3486  R=0.6549  F1=0.4550  PR-AUC=0.4703
+
+============================================================
+Cross-Validation Summary (mean +/- std)
+============================================================
+
+logistic_regression:
+  precision: 0.5783 +/- 0.0991
+  recall: 0.6940 +/- 0.0628
+  f1: 0.6283 +/- 0.0808
+  pr_auc: 0.6876 +/- 0.1009
+
+random_forest:
+  precision: 0.5929 +/- 0.0911
+  recall: 0.7034 +/- 0.0476
+  f1: 0.6416 +/- 0.0723
+  pr_auc: 0.6675 +/- 0.1103
+
+xgboost:
+  precision: 0.4678 +/- 0.1215
+  recall: 0.6779 +/- 0.0346
+  f1: 0.5464 +/- 0.0947
+  pr_auc: 0.5832 +/- 0.0960
+
+============================================================
+Training Final Models on Full Training Set
+============================================================
+
+Training set: 494,239 samples
+Test set: 123,560 samples
+
+Training Logistic Regression...
+Training Random Forest...
+Training XGBoost...
+
+============================================================
+Test Set Results (Optimal Threshold)
+============================================================
+
+logistic_regression:
+  Threshold: 0.9784
+  Precision: 0.6077
+  Recall:    0.6540
+  F1:        0.6300
+  PR-AUC:    0.6815
+  Confusion Matrix:
+    TN= 121,131  FP=     721
+    FN=     591  TP=   1,117
+
+random_forest:
+  Threshold: 0.9090
+  Precision: 0.5665
+  Recall:    0.7108
+  F1:        0.6305
+  PR-AUC:    0.6897
+  Confusion Matrix:
+    TN= 120,923  FP=     929
+    FN=     494  TP=   1,214
+
+xgboost:
+  Threshold: 0.8056
+  Precision: 0.5438
+  Recall:    0.6610
+  F1:        0.5967
+  PR-AUC:    0.6430
+  Confusion Matrix:
+    TN= 120,905  FP=     947
+    FN=     579  TP=   1,129
+
+============================================================
+Feature Importance
+============================================================
+
+Random Forest - Top 10 Features:
+                 AQHI_lag_1: 0.2207
+        AQHI_rolling_mean_3: 0.1632
+                 AQHI_lag_2: 0.1321
+         AQHI_rolling_std_6: 0.1160
+                AQHI_diff_3: 0.0649
+        AQHI_rolling_mean_6: 0.0645
+                 AQHI_lag_3: 0.0409
+                       hour: 0.0360
+                AQHI_diff_1: 0.0287
+                   hour_sin: 0.0233
+
+XGBoost - Top 10 Features:
+                 AQHI_lag_1: 0.3997
+        AQHI_rolling_mean_3: 0.2195
+                AQHI_diff_3: 0.0889
+                 AQHI_lag_2: 0.0464
+         AQHI_rolling_std_6: 0.0442
+                   hour_cos: 0.0348
+                AQHI_diff_1: 0.0270
+                       Temp: 0.0108
+                  dayofyear: 0.0095
+                    WetBulb: 0.0094
+
+Logistic Regression - Top 10 |Coefficients|:
+        AQHI_rolling_mean_6: -1.3588
+                   hour_cos: -1.3156
+                 AQHI_lag_1: +1.1579
+        AQHI_rolling_mean_3: +1.0308
+                 AQHI_lag_2: +1.0272
+                 AQHI_lag_3: +0.8437
+                AQHI_diff_3: +0.7260
+                       Temp: +0.6768
+                   Rainfall: -0.5907
+                   hour_sin: -0.5492
+
+============================================================
+Cost-Benefit Analysis
+============================================================
+Assumption: Missing a high-risk alert (FN) is 5x more costly
+            than a false alarm (FP)
+
+logistic_regression:
+  Missed alerts (FN): 591
+  False alarms (FP):  721
+  Total cost:         3,676
+  Baseline cost:      8,540
+  Cost reduction:     56.96%
+
+random_forest:
+  Missed alerts (FN): 494
+  False alarms (FP):  929
+  Total cost:         3,399
+  Baseline cost:      8,540
+  Cost reduction:     60.20%
+
+xgboost:
+  Missed alerts (FN): 579
+  False alarms (FP):  947
+  Total cost:         3,842
+  Baseline cost:      8,540
+  Cost reduction:     55.01%
+
+Results saved to: /Users/zane./Desktop/Cityu semA lesson/5001/5001project/5001_gp_project/output/model_results.json
+Predictions saved to: /Users/zane./Desktop/Cityu semA lesson/5001/5001project/5001_gp_project/output/predictions.json

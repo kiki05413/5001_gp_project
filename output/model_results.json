@@ -2,154 +2,154 @@
   "cv_summary": {
     "logistic_regression": {
       "precision": {
-        "mean": 0.5656740576388579,
-        "std": 0.11794963294013075
+        "mean": 0.578310721443297,
+        "std": 0.09909566961422181
       },
       "recall": {
-        "mean": 0.6858133368408371,
-        "std": 0.0505255119219912
+        "mean": 0.6939897025265341,
+        "std": 0.06277856748052695
       },
       "f1": {
-        "mean": 0.6156433628234046,
-        "std": 0.0898722914793169
+        "mean": 0.6283008233581227,
+        "std": 0.08076260725892029
       },
       "pr_auc": {
-        "mean": 0.6789064334749318,
-        "std": 0.10149781005868296
+        "mean": 0.6875722618306939,
+        "std": 0.10093554962746337
       }
     },
     "random_forest": {
       "precision": {
-        "mean": 0.5796205832722148,
-        "std": 0.11084299173339753
+        "mean": 0.5928620378865741,
+        "std": 0.09114196665407058
       },
       "recall": {
-        "mean": 0.6927082159975892,
-        "std": 0.039032568826437505
+        "mean": 0.7034117206815704,
+        "std": 0.04755695336599309
       },
       "f1": {
-        "mean": 0.6273343469901246,
-        "std": 0.07994315101732026
+        "mean": 0.6416253672299466,
+        "std": 0.07228293474529031
       },
       "pr_auc": {
-        "mean": 0.6633657926496822,
-        "std": 0.11132994376420521
+        "mean": 0.6674636949439149,
+        "std": 0.11025604271539721
       }
     },
     "xgboost": {
       "precision": {
-        "mean": 0.4808073030997493,
-        "std": 0.11921294488930538
+        "mean": 0.4678102732734149,
+        "std": 0.121543490069034
       },
       "recall": {
-        "mean": 0.6633043967860164,
-        "std": 0.01456105487420548
+        "mean": 0.6778613606570366,
+        "std": 0.03462023636728075
       },
       "f1": {
-        "mean": 0.5498794675326779,
-        "std": 0.087811392828654
+        "mean": 0.5464053133236269,
+        "std": 0.09470113501404392
       },
       "pr_auc": {
-        "mean": 0.5799989020834326,
-        "std": 0.10414396367124949
+        "mean": 0.5832373932332269,
+        "std": 0.09595297741679308
       }
     }
   },
   "cv_results": {
     "logistic_regression": [
       {
-        "precision": 0.3996212121212121,
-        "recall": 0.650231124807396,
-        "f1": 0.4950146627565982,
-        "pr_auc": 0.5428016344393202
+        "precision": 0.4485253199777407,
+        "recall": 0.65,
+        "f1": 0.5307869608165954,
+        "pr_auc": 0.5484469494197545
       },
       {
-        "precision": 0.7057374164026751,
-        "recall": 0.78198127925117,
-        "f1": 0.7419056429232193,
-        "pr_auc": 0.8190847186464103
+        "precision": 0.6252927400468384,
+        "recall": 0.6576354679802956,
+        "f1": 0.6410564225690276,
+        "pr_auc": 0.7054810687443506
       },
       {
-        "precision": 0.651106833493744,
-        "recall": 0.691717791411043,
-        "f1": 0.6707982151710461,
-        "pr_auc": 0.752054625702799
+        "precision": 0.6897226753670473,
+        "recall": 0.8152718858465098,
+        "f1": 0.7472605160834217,
+        "pr_auc": 0.8232420011005772
       },
       {
-        "precision": 0.45439330543933054,
-        "recall": 0.6510791366906474,
-        "f1": 0.5352390340069,
-        "pr_auc": 0.5902840583811333
+        "precision": 0.656813627254509,
+        "recall": 0.6947535771065183,
+        "f1": 0.6752510945145506,
+        "pr_auc": 0.7601974509279706
       },
       {
-        "precision": 0.6175115207373272,
-        "recall": 0.6540573520439292,
-        "f1": 0.6352592592592593,
-        "pr_auc": 0.6903071302049965
+        "precision": 0.4711992445703494,
+        "recall": 0.6522875816993464,
+        "f1": 0.5471491228070176,
+        "pr_auc": 0.6004938389608167
       }
     ],
     "random_forest": [
       {
-        "precision": 0.4402035623409669,
-        "recall": 0.6664098613251156,
-        "f1": 0.530186944529574,
-        "pr_auc": 0.47781357717244216
+        "precision": 0.4963768115942029,
+        "recall": 0.6629032258064517,
+        "f1": 0.5676795580110497,
+        "pr_auc": 0.4879451399904791
       },
       {
-        "precision": 0.6743704725767506,
-        "recall": 0.7624804992199687,
-        "f1": 0.7157239611934835,
-        "pr_auc": 0.771852602129484
+        "precision": 0.6365740740740741,
+        "recall": 0.6773399014778325,
+        "f1": 0.6563245823389021,
+        "pr_auc": 0.6607730239145
       },
       {
-        "precision": 0.7106756059824652,
-        "recall": 0.7044989775051125,
-        "f1": 0.7075738125802311,
-        "pr_auc": 0.7626603802341949
+        "precision": 0.6835314091680815,
+        "recall": 0.7763208638642499,
+        "f1": 0.7269772481040087,
+        "pr_auc": 0.7819539554653837
       },
       {
-        "precision": 0.45861486486486486,
-        "recall": 0.6510791366906474,
-        "f1": 0.5381565906838454,
-        "pr_auc": 0.5990239249556096
+        "precision": 0.6772946859903382,
+        "recall": 0.7429782723900371,
+        "f1": 0.7086176396259792,
+        "pr_auc": 0.783418350335649
       },
       {
-        "precision": 0.6142384105960265,
-        "recall": 0.6790726052471019,
-        "f1": 0.6450304259634888,
-        "pr_auc": 0.70547847875668
+        "precision": 0.470533208606174,
+        "recall": 0.657516339869281,
+        "f1": 0.5485278080697928,
+        "pr_auc": 0.6232280050135626
       }
     ],
     "xgboost": [
       {
-        "precision": 0.31734732109404273,
-        "recall": 0.652542372881356,
-        "f1": 0.42702293924880264,
-        "pr_auc": 0.43222397285624675
+        "precision": 0.46782316731952994,
+        "recall": 0.6741935483870968,
+        "f1": 0.5523620746613809,
+        "pr_auc": 0.5680379119829758
       },
       {
-        "precision": 0.5981988223068929,
-        "recall": 0.6735569422776911,
-        "f1": 0.6336452027150982,
-        "pr_auc": 0.6808259620310155
+        "precision": 0.3161676646706587,
+        "recall": 0.6502463054187192,
+        "f1": 0.4254633360193392,
+        "pr_auc": 0.49422680267963576
       },
       {
-        "precision": 0.6048604860486049,
-        "recall": 0.6871165644171779,
-        "f1": 0.6433700335088559,
-        "pr_auc": 0.6792436686329488
+        "precision": 0.6042762004907115,
+        "recall": 0.6648669494793675,
+        "f1": 0.6331252295262578,
+        "pr_auc": 0.6639693186571497
       },
       {
-        "precision": 0.36394101876675605,
-        "recall": 0.6510791366906474,
-        "f1": 0.46689595872742906,
-        "pr_auc": 0.4796571461339968
+        "precision": 0.6021413276231263,
+        "recall": 0.7450980392156863,
+        "f1": 0.6660350544765514,
+        "pr_auc": 0.7196514527945311
       },
       {
-        "precision": 0.5196888672824501,
-        "recall": 0.6522269676632093,
-        "f1": 0.5784632034632035,
-        "pr_auc": 0.6280437607629551
+        "precision": 0.348643006263048,
+        "recall": 0.6549019607843137,
+        "f1": 0.4550408719346049,
+        "pr_auc": 0.47030148005184186
       }
     ]
   },
@@ -161,7 +161,7 @@
         "precision": 0.2074953154278576,
         "recall": 0.9724824355971897,
         "f1": 0.3420158550396376,
-        "pr_auc": 0.68150763061878,
+        "pr_auc": 0.6815073048140896,
         "confusion_matrix": [
           [
             115508,
@@ -174,11 +174,11 @@
         ]
       },
       "optimal_threshold": {
-        "threshold": 0.9784457983778386,
+        "threshold": 0.9784457974037487,
         "precision": 0.6077257889009793,
         "recall": 0.6539812646370023,
         "f1": 0.6300056401579244,
-        "pr_auc": 0.68150763061878,
+        "pr_auc": 0.6815073048140896,
         "confusion_matrix": [
           [
             121131,
@@ -202,88 +202,88 @@
       "model": "Random Forest",
       "default_threshold": {
         "threshold": 0.5,
-        "precision": 0.3186703821656051,
-        "recall": 0.9373536299765808,
-        "f1": 0.4756387403446227,
-        "pr_auc": 0.6828155832513196,
+        "precision": 0.31899641577060933,
+        "recall": 0.9379391100702577,
+        "f1": 0.47607726597325406,
+        "pr_auc": 0.6897328316995175,
         "confusion_matrix": [
           [
-            118429,
-            3423
+            118432,
+            3420
           ],
           [
-            107,
-            1601
+            106,
+            1602
           ]
         ]
       },
       "optimal_threshold": {
-        "threshold": 0.8926678667326235,
-        "precision": 0.5421686746987951,
-        "recall": 0.7377049180327869,
-        "f1": 0.625,
-        "pr_auc": 0.6828155832513196,
+        "threshold": 0.9090466874896741,
+        "precision": 0.5664955669622025,
+        "recall": 0.7107728337236534,
+        "f1": 0.6304855881589198,
+        "pr_auc": 0.6897328316995175,
         "confusion_matrix": [
           [
-            120788,
-            1064
+            120923,
+            929
           ],
           [
-            448,
-            1260
+            494,
+            1214
           ]
         ]
       },
       "cost_analysis": {
-        "fn": 448,
-        "fp": 1064,
-        "total_cost": 3304,
+        "fn": 494,
+        "fp": 929,
+        "total_cost": 3399,
         "baseline_cost": 8540,
-        "cost_reduction_pct": 61.31147540983607
+        "cost_reduction_pct": 60.19906323185011
       }
     },
     "xgboost": {
       "model": "XGBoost",
       "default_threshold": {
         "threshold": 0.5,
-        "precision": 0.40203784570596796,
-        "recall": 0.8085480093676815,
-        "f1": 0.5370406377600622,
-        "pr_auc": 0.6541065898481867,
+        "precision": 0.4091710758377425,
+        "recall": 0.8149882903981265,
+        "f1": 0.5448140900195695,
+        "pr_auc": 0.6430334859207095,
         "confusion_matrix": [
           [
-            119798,
-            2054
+            119842,
+            2010
           ],
           [
-            327,
-            1381
+            316,
+            1392
           ]
         ]
       },
       "optimal_threshold": {
-        "threshold": 0.7479490637779236,
-        "precision": 0.5074436410038281,
-        "recall": 0.6984777517564403,
-        "f1": 0.587829514658783,
-        "pr_auc": 0.6541065898481867,
+        "threshold": 0.8055983781814575,
+        "precision": 0.5438342967244701,
+        "recall": 0.6610070257611241,
+        "f1": 0.596723044397463,
+        "pr_auc": 0.6430334859207095,
         "confusion_matrix": [
           [
-            120694,
-            1158
+            120905,
+            947
           ],
           [
-            515,
-            1193
+            579,
+            1129
           ]
         ]
       },
       "cost_analysis": {
-        "fn": 515,
-        "fp": 1158,
-        "total_cost": 3733,
+        "fn": 579,
+        "fp": 947,
+        "total_cost": 3842,
         "baseline_cost": 8540,
-        "cost_reduction_pct": 56.28805620608899
+        "cost_reduction_pct": 55.011709601873534
       }
     }
   },
@@ -291,358 +291,358 @@
     "random_forest": [
       {
         "feature": "AQHI_lag_1",
-        "importance": 0.22171542762129548
+        "importance": 0.22068171976335438
       },
       {
         "feature": "AQHI_rolling_mean_3",
-        "importance": 0.1614516216663461
+        "importance": 0.16317468701414145
       },
       {
         "feature": "AQHI_lag_2",
-        "importance": 0.13277527109080375
+        "importance": 0.132057810841781
       },
       {
         "feature": "AQHI_rolling_std_6",
-        "importance": 0.11583940659351666
+        "importance": 0.11601860419675072
       },
       {
         "feature": "AQHI_diff_3",
-        "importance": 0.0646351691619468
+        "importance": 0.06493645361510378
       },
       {
         "feature": "AQHI_rolling_mean_6",
-        "importance": 0.06406809553442819
+        "importance": 0.06450714342032478
       },
       {
         "feature": "AQHI_lag_3",
-        "importance": 0.04116412131620434
+        "importance": 0.040900045473648707
       },
       {
         "feature": "hour",
-        "importance": 0.036222531278116615
+        "importance": 0.03598011199064941
       },
       {
         "feature": "AQHI_diff_1",
-        "importance": 0.028997212844925596
+        "importance": 0.028705682190250735
       },
       {
         "feature": "hour_sin",
-        "importance": 0.023281617218608462
+        "importance": 0.023303026118660603
       },
       {
         "feature": "hour_cos",
-        "importance": 0.019358549927840685
+        "importance": 0.0194668562928821
       },
       {
         "feature": "AQHI_lag_24",
-        "importance": 0.018350467536440478
-      },
-      {
-        "feature": "Temp",
-        "importance": 0.01223569534337795
+        "importance": 0.018164250117123564
       },
       {
         "feature": "RH",
-        "importance": 0.012056210936001259
+        "importance": 0.012068501667363046
+      },
+      {
+        "feature": "Temp",
+        "importance": 0.012065174288281567
       },
       {
         "feature": "AQHI_lag_6",
-        "importance": 0.009518469183644617
+        "importance": 0.009576342796976802
       },
       {
         "feature": "WetBulb",
-        "importance": 0.009074320524288635
+        "importance": 0.009090052099349433
       },
       {
         "feature": "dayofyear",
-        "importance": 0.008016401308989578
+        "importance": 0.008086237131639404
       },
       {
         "feature": "month_sin",
-        "importance": 0.004531779732025466
-      },
-      {
-        "feature": "month",
-        "importance": 0.0032889307830439576
+        "importance": 0.004541820411465726
       },
       {
         "feature": "month_cos",
-        "importance": 0.003253101359755069
+        "importance": 0.003279202426262048
+      },
+      {
+        "feature": "month",
+        "importance": 0.003246556274276948
       },
       {
         "feature": "AQHI_lag_12",
-        "importance": 0.0027144643899919673
+        "importance": 0.0027475583001405116
       },
       {
         "feature": "dayofweek",
-        "importance": 0.00222674319978415
+        "importance": 0.0022158757020905974
       },
       {
         "feature": "dow_sin",
-        "importance": 0.001939111482673035
+        "importance": 0.0019222274178998606
       },
       {
         "feature": "dow_cos",
-        "importance": 0.0014673512616438277
+        "importance": 0.0014540234455938789
       },
       {
         "feature": "Rainfall",
-        "importance": 0.0010528752606796758
+        "importance": 0.0010513864377231497
       },
       {
         "feature": "is_weekend",
-        "importance": 0.000508119663860047
+        "importance": 0.0005042798259893402
       },
       {
         "feature": "is_roadside",
-        "importance": 0.0002569337797676339
+        "importance": 0.0002543707402764393
       }
     ],
     "xgboost": [
       {
         "feature": "AQHI_lag_1",
-        "importance": 0.42611372470855713
+        "importance": 0.3996642529964447
       },
       {
         "feature": "AQHI_rolling_mean_3",
-        "importance": 0.1732337325811386
+        "importance": 0.21953421831130981
       },
       {
         "feature": "AQHI_diff_3",
-        "importance": 0.0942302942276001
+        "importance": 0.08889240771532059
       },
       {
         "feature": "AQHI_lag_2",
-        "importance": 0.07356680184602737
+        "importance": 0.04643842577934265
       },
       {
         "feature": "AQHI_rolling_std_6",
-        "importance": 0.0496092364192009
+        "importance": 0.0442294105887413
       },
       {
         "feature": "hour_cos",
-        "importance": 0.03410021960735321
-      },
-      {
-        "feature": "Temp",
-        "importance": 0.011389991268515587
-      },
-      {
-        "feature": "month",
-        "importance": 0.010347681120038033
-      },
-      {
-        "feature": "dayofyear",
-        "importance": 0.009880997240543365
-      },
-      {
-        "feature": "WetBulb",
-        "importance": 0.00977261457592249
-      },
-      {
-        "feature": "RH",
-        "importance": 0.008591809310019016
-      },
-      {
-        "feature": "month_cos",
-        "importance": 0.008114071562886238
-      },
-      {
-        "feature": "month_sin",
-        "importance": 0.007993359118700027
-      },
-      {
-        "feature": "dow_cos",
-        "importance": 0.007894996553659439
-      },
-      {
-        "feature": "hour_sin",
-        "importance": 0.007807251997292042
+        "importance": 0.03479684889316559
       },
       {
         "feature": "AQHI_diff_1",
-        "importance": 0.007700870279222727
+        "importance": 0.027000971138477325
+      },
+      {
+        "feature": "Temp",
+        "importance": 0.010804672725498676
+      },
+      {
+        "feature": "dayofyear",
+        "importance": 0.00946427509188652
+      },
+      {
+        "feature": "WetBulb",
+        "importance": 0.009375338442623615
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.009180411696434021
       },
       {
         "feature": "hour",
-        "importance": 0.006634957157075405
+        "importance": 0.00883517786860466
       },
       {
-        "feature": "dayofweek",
-        "importance": 0.006136175245046616
+        "feature": "RH",
+        "importance": 0.008171480149030685
       },
       {
-        "feature": "AQHI_lag_24",
-        "importance": 0.005860870238393545
+        "feature": "hour_sin",
+        "importance": 0.008163421414792538
       },
       {
-        "feature": "dow_sin",
-        "importance": 0.005577403120696545
+        "feature": "month_cos",
+        "importance": 0.008092244155704975
       },
       {
-        "feature": "is_weekend",
-        "importance": 0.0054647186771035194
+        "feature": "month",
+        "importance": 0.00793104525655508
       },
       {
         "feature": "AQHI_rolling_mean_6",
-        "importance": 0.005464383400976658
+        "importance": 0.007164001930505037
       },
       {
-        "feature": "AQHI_lag_12",
-        "importance": 0.0052033839747309685
+        "feature": "dayofweek",
+        "importance": 0.0067719048820436
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.006031010765582323
+      },
+      {
+        "feature": "AQHI_lag_24",
+        "importance": 0.005805798806250095
       },
       {
         "feature": "AQHI_lag_3",
-        "importance": 0.005166737828403711
+        "importance": 0.005558673292398453
       },
       {
-        "feature": "AQHI_lag_6",
-        "importance": 0.00511709600687027
+        "feature": "dow_sin",
+        "importance": 0.005428499076515436
       },
       {
         "feature": "Rainfall",
-        "importance": 0.004516648594290018
+        "importance": 0.005264879669994116
+      },
+      {
+        "feature": "AQHI_lag_12",
+        "importance": 0.004826399963349104
+      },
+      {
+        "feature": "AQHI_lag_6",
+        "importance": 0.004715166985988617
       },
       {
         "feature": "is_roadside",
-        "importance": 0.00450993562117219
+        "importance": 0.004620454739779234
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.003238645615056157
       }
     ],
     "logistic_regression": [
       {
         "feature": "AQHI_rolling_mean_6",
-        "coefficient": -1.358756966801897,
-        "abs_coefficient": 1.358756966801897
+        "coefficient": -1.3587570205083712,
+        "abs_coefficient": 1.3587570205083712
       },
       {
         "feature": "hour_cos",
-        "coefficient": -1.3156363944907794,
-        "abs_coefficient": 1.3156363944907794
+        "coefficient": -1.315636391636756,
+        "abs_coefficient": 1.315636391636756
       },
       {
         "feature": "AQHI_lag_1",
-        "coefficient": 1.1579036286814717,
-        "abs_coefficient": 1.1579036286814717
+        "coefficient": 1.1579036402934662,
+        "abs_coefficient": 1.1579036402934662
       },
       {
         "feature": "AQHI_rolling_mean_3",
-        "coefficient": 1.0307756609740097,
-        "abs_coefficient": 1.0307756609740097
+        "coefficient": 1.0307756755077293,
+        "abs_coefficient": 1.0307756755077293
       },
       {
         "feature": "AQHI_lag_2",
-        "coefficient": 1.0272387417730457,
-        "abs_coefficient": 1.0272387417730457
+        "coefficient": 1.0272387437194246,
+        "abs_coefficient": 1.0272387437194246
       },
       {
         "feature": "AQHI_lag_3",
-        "coefficient": 0.8437431020897346,
-        "abs_coefficient": 0.8437431020897346
+        "coefficient": 0.8437431312360939,
+        "abs_coefficient": 0.8437431312360939
       },
       {
         "feature": "AQHI_diff_3",
-        "coefficient": 0.725966862001407,
-        "abs_coefficient": 0.725966862001407
+        "coefficient": 0.7259668214972981,
+        "abs_coefficient": 0.7259668214972981
       },
       {
         "feature": "Temp",
-        "coefficient": 0.6767750679667779,
-        "abs_coefficient": 0.6767750679667779
+        "coefficient": 0.6767751005597865,
+        "abs_coefficient": 0.6767751005597865
       },
       {
         "feature": "Rainfall",
-        "coefficient": -0.5907071283704,
-        "abs_coefficient": 0.5907071283704
+        "coefficient": -0.59070703701932,
+        "abs_coefficient": 0.59070703701932
       },
       {
         "feature": "hour_sin",
-        "coefficient": -0.549245234539003,
-        "abs_coefficient": 0.549245234539003
+        "coefficient": -0.5492451928567389,
+        "abs_coefficient": 0.5492451928567389
       },
       {
         "feature": "month",
-        "coefficient": -0.5108641392209827,
-        "abs_coefficient": 0.5108641392209827
+        "coefficient": -0.5108641746838372,
+        "abs_coefficient": 0.5108641746838372
       },
       {
         "feature": "AQHI_lag_6",
-        "coefficient": 0.43961717902548175,
-        "abs_coefficient": 0.43961717902548175
+        "coefficient": 0.4396171664423998,
+        "abs_coefficient": 0.4396171664423998
       },
       {
         "feature": "AQHI_diff_1",
-        "coefficient": 0.43803872669805677,
-        "abs_coefficient": 0.43803872669805677
+        "coefficient": 0.4380387590953114,
+        "abs_coefficient": 0.4380387590953114
       },
       {
         "feature": "dayofyear",
-        "coefficient": 0.3552157697869576,
-        "abs_coefficient": 0.3552157697869576
+        "coefficient": 0.3552158156452502,
+        "abs_coefficient": 0.3552158156452502
       },
       {
         "feature": "AQHI_rolling_std_6",
-        "coefficient": 0.3319677043731657,
-        "abs_coefficient": 0.3319677043731657
+        "coefficient": 0.3319677120665395,
+        "abs_coefficient": 0.3319677120665395
       },
       {
         "feature": "WetBulb",
-        "coefficient": 0.32695517727033263,
-        "abs_coefficient": 0.32695517727033263
+        "coefficient": 0.3269551802022005,
+        "abs_coefficient": 0.3269551802022005
       },
       {
         "feature": "hour",
-        "coefficient": -0.2658218402544816,
-        "abs_coefficient": 0.2658218402544816
+        "coefficient": -0.26582181855685844,
+        "abs_coefficient": 0.26582181855685844
       },
       {
         "feature": "month_sin",
-        "coefficient": 0.25134138764323993,
-        "abs_coefficient": 0.25134138764323993
+        "coefficient": 0.25134142723893227,
+        "abs_coefficient": 0.25134142723893227
       },
       {
         "feature": "RH",
-        "coefficient": -0.1991614931956355,
-        "abs_coefficient": 0.1991614931956355
+        "coefficient": -0.19916150001501046,
+        "abs_coefficient": 0.19916150001501046
       },
       {
         "feature": "month_cos",
-        "coefficient": 0.16395539407421578,
-        "abs_coefficient": 0.16395539407421578
+        "coefficient": 0.1639554166090152,
+        "abs_coefficient": 0.1639554166090152
       },
       {
         "feature": "dow_cos",
-        "coefficient": -0.15686697134176192,
-        "abs_coefficient": 0.15686697134176192
+        "coefficient": -0.15686696687745275,
+        "abs_coefficient": 0.15686696687745275
       },
       {
         "feature": "dayofweek",
-        "coefficient": 0.15401654085601554,
-        "abs_coefficient": 0.15401654085601554
+        "coefficient": 0.15401656636760125,
+        "abs_coefficient": 0.15401656636760125
       },
       {
         "feature": "dow_sin",
-        "coefficient": 0.13940220621428692,
-        "abs_coefficient": 0.13940220621428692
+        "coefficient": 0.139402235246599,
+        "abs_coefficient": 0.139402235246599
       },
       {
         "feature": "AQHI_lag_24",
-        "coefficient": 0.1064332024158441,
-        "abs_coefficient": 0.1064332024158441
+        "coefficient": 0.1064332086896838,
+        "abs_coefficient": 0.1064332086896838
       },
       {
         "feature": "is_roadside",
-        "coefficient": -0.057560869436926586,
-        "abs_coefficient": 0.057560869436926586
+        "coefficient": -0.05756086527897183,
+        "abs_coefficient": 0.05756086527897183
       },
       {
         "feature": "is_weekend",
-        "coefficient": -0.025016117241994252,
-        "abs_coefficient": 0.025016117241994252
+        "coefficient": -0.025016117419120746,
+        "abs_coefficient": 0.025016117419120746
       },
       {
         "feature": "AQHI_lag_12",
-        "coefficient": -0.004580144774030206,
-        "abs_coefficient": 0.004580144774030206
+        "coefficient": -0.0045801356284959835,
+        "abs_coefficient": 0.0045801356284959835
       }
     ]
   },
